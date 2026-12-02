@@ -3152,10 +3152,10 @@ SPDX-License-Identifier: Apache-2.0
     <g transform="translate(20 20) scale(2.5)" stroke-width="2.1">${Sh[t]}</g>
   </g>`}const Ew={app:["halloffame"],creator:["marketplace"]};function Aw(t,e,n={}){n.home;const i=$,r=[...t!=="app"&&!hl?["app"]:[],...Ew[t]??[]];return S`${i}${n.afterHome??$}${r.filter(s=>s!==t).map(s=>S`<a class="m-help m-place ${s}" href=${Ni(s,t,e)} title=${qa[s]} aria-label=${qa[s]}>
         ${s==="app"?G`<svg viewBox="24 10 52 78" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">${vh}</g></svg>`:G`<svg viewBox="0 0 24 24" aria-hidden="true">${Sh[s]}</svg>`}
-      </a>`)}`}const _w=parseFloat("0.246+")<1;function Iw(t){return S`<hero-version-line .tip=${t}></hero-version-line>`}const Ya={en:{word:"Offline",title:"No internet connection: signing in, saving and the choir’s recordings wait until you are back online."},de:{word:"Offline",title:"Keine Internetverbindung: Anmelden, Speichern und die Aufnahmen warten, bis du wieder online bist."}},xw=G`<path d="M7 18h10.5a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.6 9.1 4.5 4.5 0 0 0 7 18z" /><path d="M4 4l16 16" />`;class Th extends Te{constructor(){super(...arguments),this.tip="",this.offlineOnly=!1,this.offline=!navigator.onLine,this.changed=()=>this.offline=!navigator.onLine}createRenderRoot(){return this}connectedCallback(){super.connectedCallback(),this.changed(),window.addEventListener("online",this.changed),window.addEventListener("offline",this.changed)}disconnectedCallback(){super.disconnectedCallback(),window.removeEventListener("online",this.changed),window.removeEventListener("offline",this.changed)}render(){if(this.offline){const e=ne()==="de"?Ya.de:Ya.en;return S`<span class="m-version-line m-offline" role="status" title=${e.title}>
+      </a>`)}`}const _w=parseFloat("0.247+")<1;function Iw(t){return S`<hero-version-line .tip=${t}></hero-version-line>`}const Ya={en:{word:"Offline",title:"No internet connection: signing in, saving and the choir’s recordings wait until you are back online."},de:{word:"Offline",title:"Keine Internetverbindung: Anmelden, Speichern und die Aufnahmen warten, bis du wieder online bist."}},xw=G`<path d="M7 18h10.5a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.6 9.1 4.5 4.5 0 0 0 7 18z" /><path d="M4 4l16 16" />`;class Th extends Te{constructor(){super(...arguments),this.tip="",this.offlineOnly=!1,this.offline=!navigator.onLine,this.changed=()=>this.offline=!navigator.onLine}createRenderRoot(){return this}connectedCallback(){super.connectedCallback(),this.changed(),window.addEventListener("online",this.changed),window.addEventListener("offline",this.changed)}disconnectedCallback(){super.disconnectedCallback(),window.removeEventListener("online",this.changed),window.removeEventListener("offline",this.changed)}render(){if(this.offline){const e=ne()==="de"?Ya.de:Ya.en;return S`<span class="m-version-line m-offline" role="status" title=${e.title}>
         <svg viewBox="0 0 24 24" aria-hidden="true">${xw}</svg>${e.word}
       </span>`}return this.offlineOnly?"":S`<span class="m-version-line">
-      <span class="m-version" title=${this.tip}>v${"0.246+"}</span>
+      <span class="m-version" title=${this.tip}>v${"0.247+"}</span>
       ${_w?S`<span class="m-beta">Beta</span>`:""}
     </span>`}}Th.properties={tip:{},offlineOnly:{type:Boolean,attribute:"offline-only"},offline:{state:!0}};customElements.get("hero-version-line")||customElements.define("hero-version-line",Th);const $w=_e`
     /* The round keys (help, home, the places): header-key.ts, the one look of every header key */
@@ -3212,7 +3212,7 @@ SPDX-License-Identifier: Apache-2.0
         height: 32px;
       }
     }
-    /* The name with the build's version ("0.246+") under it, left aligned; cut where the keys need the room */
+    /* The name with the build's version ("0.247+") under it, left aligned; cut where the keys need the room */
     .m-titles {
       display: flex;
       flex-direction: column;
@@ -4209,7 +4209,7 @@ SPDX-License-Identifier: Apache-2.0
           <span class="m-titles">
             <!-- The app's name as it is, the help's in the theme colour -->
             <span class="m-name">${mt().app.name} <span class="accent">${t}</span></span>
-            ${Iw(q().versionTitle("0.246+","25367c0 · ef989d0"))}
+            ${Iw(q().versionTitle("0.247+","a1f4ace · 84e78a5"))}
           </span>
         </a>
         <div class="m-header-end">
